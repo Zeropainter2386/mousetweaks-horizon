@@ -2,7 +2,7 @@
 
 Inventory mouse tweaks: drag to place, gather or quick-move items, and use the wheel to move items
 one at a time. A port of [Mouse Tweaks](https://github.com/YaLTeR/MouseTweaks) by Ivan Molodetskikh
-(YaLTeR), from the MCRE-Mods Horizon port, rewritten on Horizon's mod API (no mixins) for **Horizon Nightly 2026-11-22** (f1bb66f, mod API 0.2).
+(YaLTeR), from the MCRE-Mods Horizon port, rewritten on Horizon's mod API (no mixins) for **Horizon Nightly 2026-12-04** (8c40222, mod API 0.2). For Nightly 2026-11-22 use version 1.2.1.
 
 Unofficial: not made or supported by the original authors or the Horizon team.
 
