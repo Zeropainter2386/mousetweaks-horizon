@@ -1,0 +1,17 @@
+id = "mousetweaks"
+name = "Mouse Tweaks"
+version = "1.2.1"
+description = "Drag and wheel tweaks for inventories: right-drag to drop one item per slot, left-drag to gather or quick-move, the wheel to move items one at a time. Port of Mouse Tweaks by Ivan Molodetskikh (YaLTeR); Horizon port by MCRE-Mods; rewritten on the mod API for Nightly 2026-11-22 by Zeropainter2386."
+authors = ["Ivan Molodetskikh (YaLTeR)", "MCRE-Mods (DeportedToHell)", "Zeropainter2386"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/YaLTeR/MouseTweaks"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+# A native mod on the mod API alone: no [[native.mixin]] rows, so the launcher builds it without
+# the horizon-mixins tool. Pins from the f1bb66f SDK's sdk.json.
+[native]
+game = "26.3"
+horizon = "f1bb66f353cf67f2aa4665293fc75c8d91186fc7"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

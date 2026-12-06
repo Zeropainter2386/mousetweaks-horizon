@@ -1,0 +1,18 @@
+{
+  "mousetweaks.setting.rmb_tweak": "ПКМ-протяжка",
+  "mousetweaks.setting.lmb_tweak_with_item": "ЛКМ с предметом",
+  "mousetweaks.setting.lmb_tweak_without_item": "ЛКМ без предмета",
+  "mousetweaks.setting.wheel_tweak": "Колесо мыши",
+  "mousetweaks.setting.wheel_search_order": "Порядок поиска",
+  "mousetweaks.setting.wheel_scroll_direction": "Направление",
+  "mousetweaks.setting.scroll_item_scaling": "Шаг колеса",
+  "mousetweaks.setting.debug_log": "Журнал отладки (колесо, в %TEMP%\\mousetweaks-debug.log)",
+  "mousetweaks.order.first_to_last": "С первого слота",
+  "mousetweaks.order.last_to_first": "С последнего слота",
+  "mousetweaks.direction.normal": "Вниз — отдать, вверх — забрать",
+  "mousetweaks.direction.inverted": "Вверх — отдать, вниз — забрать",
+  "mousetweaks.direction.position_aware": "По положению инвентаря",
+  "mousetweaks.direction.position_aware_inverted": "По положению инвентаря, наоборот",
+  "mousetweaks.scaling.proportional": "Сколько щелчков, столько предметов",
+  "mousetweaks.scaling.always_one": "Всегда один предмет (для macOS)"
+}

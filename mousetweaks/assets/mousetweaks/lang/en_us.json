@@ -1,0 +1,18 @@
+{
+  "mousetweaks.setting.rmb_tweak": "RMB Tweak",
+  "mousetweaks.setting.lmb_tweak_with_item": "LMB Tweak With Item",
+  "mousetweaks.setting.lmb_tweak_without_item": "LMB Tweak Without Item",
+  "mousetweaks.setting.wheel_tweak": "Wheel Tweak",
+  "mousetweaks.setting.wheel_search_order": "Wheel Tweak Search Order",
+  "mousetweaks.setting.wheel_scroll_direction": "Scroll Direction",
+  "mousetweaks.setting.scroll_item_scaling": "Scroll Scaling",
+  "mousetweaks.setting.debug_log": "Debug Log (wheel, to %TEMP%\\mousetweaks-debug.log)",
+  "mousetweaks.order.first_to_last": "First to Last",
+  "mousetweaks.order.last_to_first": "Last to First",
+  "mousetweaks.direction.normal": "Down to Push, Up to Pull",
+  "mousetweaks.direction.inverted": "Up to Push, Down to Pull",
+  "mousetweaks.direction.position_aware": "Inventory Position Aware",
+  "mousetweaks.direction.position_aware_inverted": "Inventory Position Aware, Inverted",
+  "mousetweaks.scaling.proportional": "Multiple Wheel Clicks Move Multiple Items",
+  "mousetweaks.scaling.always_one": "Always Move One Item (macOS Compatibility)"
+}
